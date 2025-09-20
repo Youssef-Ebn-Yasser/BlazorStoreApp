@@ -1,0 +1,63 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - ClothingStore</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/ClothingStore.styles.css" asp-append-version="true" />
+    <link href="~/icons/bootstrap-icons.css" rel="stylesheet" />
+    <link href="~/css/LayoutCss.css" rel="stylesheet" />
+
+</head>
+<body>
+    <div>
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top" style="background-color: #19283f;">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center" href="#">
+                    <i class="bi bi-shop me-3" style="font-size: 1.5rem;color: #8B0000"></i>
+                    <span style="color: whitesmoke;">Shoop</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item mx-3">
+                            <a class="nav-link p-2 p-lg-3 navbar-link" asp-action="Create" asp-controller="Product">ProductAdd</a>
+                        </li>
+                        <li class="nav-item mx-3">
+                            <a class="nav-link p-2 p-lg-3 navbar-link" href="#">Women</a>
+                        </li>
+                        <li class="nav-item mx-3">
+                            <a class="nav-link p-2 p-lg-3 navbar-link" href="#">Children</a>
+                        </li>
+                        <li class="nav-item mx-3">
+                            <a class="nav-link p-2 p-lg-3 navbar-link" href="#">Youth</a>
+                        </li>
+                        <div class="search ps-3 pe-3 d-none d-lg-block">
+                            <i class="svg fa-solid fa-magnifying-glass"></i>
+                        </div>
+                        <div style="margin-top:7px">
+                            <a class="nav-link navbar-link" asp-action="Login" asp-controller="LoginAndRegistration">
+                                <i class="bi bi-person-circle me-1" style="margin-top:10px; font-size: 1.2rem; color: #8B0000;"></i>Login
+                            </a>
+                        </div>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+       <div style="margin-top:-80px"> 
+
+        @RenderBody()
+         </div> 
+    </div>
+
+
+
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

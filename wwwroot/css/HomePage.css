@@ -1,0 +1,84 @@
+﻿.landing {
+    background-color: #8B0000;
+    min-height: calc(100vh - 72px)
+}
+.main-title::after {
+    content: "";
+    max-width: 120px;
+    height: 3px;
+    background-color: #33d1cc;
+    position: absolute;
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.icon-holder {
+    height: 200px;
+}
+.icon-holder .number {
+    font-size: 12rem;
+    color: #eff7fa;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.icon-holder .icon {
+    color: #33d1cc;
+    left: 50%;
+    transform: translateX(-50%);
+}
+h4 {
+    color: #8B0000;
+}
+.our-work {
+    background-color: #eff7fa;
+}
+.icon-large {
+    font-size: 4.5rem; 
+}
+.our-work {
+    background-color: #8B0000;
+}
+.active-ul {
+    background-color: #19283f;
+    color: white;
+}
+.list-unstyled li {
+    padding: .5rem 1rem;
+    cursor: pointer;
+    color: white;
+}
+.our-work ul li:not(.active):hover {
+    color: red;
+}
+.our-work .box {
+    padding: 5px;
+    overflow: hidden;
+    position: relative;
+}
+.box {
+    position: relative;
+    width: 100%;
+    height: 300px; 
+    overflow: hidden;
+}
+.box img {
+    width: 100%;
+    height: 100%; 
+    object-fit: cover; 
+}
+.subscribe {
+    background-color: #8B0000;
+}
+.subscribe input[type="text"] {
+    border: none;
+    border-bottom: 1px solid white;
+}
+.subscribe input[type="text"]:focus {
+    outline: none;
+}
+.subscribe input[type="submit"] {
+    background-color: black;
+}
+.footer {
+    background-color: #19283f;
+}

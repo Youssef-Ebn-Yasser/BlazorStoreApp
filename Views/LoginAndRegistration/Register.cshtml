@@ -1,0 +1,142 @@
+﻿@model RegistrationViewModel
+
+
+<head>
+    <link href="~/css/Register.css" rel="stylesheet" />
+</head>
+
+
+@{
+    ViewData["Title"] = "Register";
+}
+<body style="background-color:#8D0000">
+  <div class="wrapper " >
+        <form asp-action="Register" method="post" enctype="multipart/form-data">
+      <h2>Register</h2>
+      
+      <div class="input-group">
+        <div class="input-field">
+          <input asp-for="FirstName" type="text" required />
+          <label>First Name</label>
+          <span asp-validation-for="FirstName" class="text-danger"></span>
+        </div>
+        <div class="input-field">
+          <input asp-for="LastName" type="text" required />
+          <label>Last Name</label>
+          <span asp-validation-for="LastName" class="text-danger"></span>
+        </div>
+      </div>
+
+      <div class="input-group">
+        <div class="input-field">
+          <input asp-for="Username" type="text" required />
+          <label>Username</label>
+          <span asp-validation-for="Username" class="text-danger"></span>
+        </div>
+        <div class="input-field">
+          <input asp-for="Email" type="email" required />
+          <label>Email</label>
+          <span asp-validation-for="Email" class="text-danger"></span>
+        </div>
+      </div>
+
+      <div class="input-group">
+        <div class="input-field">
+          <input asp-for="Password" type="password" required />
+          <label>Password</label>
+          <span asp-validation-for="Password" class="text-danger"></span>
+        </div>
+        <div class="input-field">
+          <input asp-for="ConfirmPassword" type="password" required />
+          <label>Confirm Password</label>
+          <span asp-validation-for="ConfirmPassword" class="text-danger"></span>
+        </div>
+      </div>
+
+      <div class="input-group">
+        <div class="input-field">
+          <input asp-for="Country" type="text" required />
+          <label>Country</label>
+          <span asp-validation-for="Country" class="text-danger"></span>
+        </div>
+        <div class="input-field">
+          <input asp-for="StreetAddress" type="text" required />
+          <label>Street Address</label>
+          <span asp-validation-for="StreetAddress" class="text-danger"></span>
+        </div>
+      </div>
+
+      <div class="input-group">
+        <div class="input-field">
+          <input asp-for="City" type="text" required />
+          <label>City</label>
+          <span asp-validation-for="City" class="text-danger"></span>
+        </div>
+        <div class="input-field">
+          <input asp-for="Government" type="text" required />
+          <label>Government</label>
+          <span asp-validation-for="Government" class="text-danger"></span>
+        </div>
+                <div class="input-field">
+                    <input asp-for="nationalId" type="text" required />
+                    <label>NationalId</label>
+                    <span asp-validation-for="nationalId" class="text-danger"></span>
+                </div>
+      </div>
+            <div class="input-group">
+                <div class="input-field">
+                    <input asp-for="PhoneNumber1" type="text" required />
+                    <label>PhoneNumber1</label>
+                    <span asp-validation-for="PhoneNumber1" class="text-danger"></span>
+                </div>
+                <div class="input-field">
+                    <input asp-for="PhoneNumber2" type="text" />
+                    <label>PhoneNumber2</label>
+                    <span asp-validation-for="PhoneNumber2" class="text-danger"></span>
+                </div>
+            </div>
+      <div class="input-group">
+        <div class="gender-details">
+          <label>Gender</label>
+          <div class="gender-options">
+            <label>
+              <input asp-for="Gender" type="radio" value="male" required /> Male
+            </label>
+            <label>
+              <input asp-for="Gender" type="radio" value="female" required /> Female
+            </label>
+          </div>
+        </div>
+        <div class="input-field">
+          <input asp-for="BirthDate" type="date" required />
+          <span asp-validation-for="BirthDate" class="text-danger"></span>
+        </div>
+      </div>
+
+      <div class="input-group">
+        <div class="input-field">
+          <select asp-for="SelectedCountry" >
+            <option value="">Select Country</option>
+            <!-- Add country options as in the previous form -->
+          </select>
+        </div>
+        <div class="input-field">
+          <select asp-for="AdminType" required>
+            <option value="">Select Admin Type</option>
+            <option value="superadmin">Admin</option>
+            <option value="admin">Client</option>
+          </select>
+        </div>
+      </div>
+
+      <button type="submit">Register</button>
+    </form>
+  </div>
+</body>
+  @* Include validation scripts *@
+  <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+  <script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+
+
+@{
+}
